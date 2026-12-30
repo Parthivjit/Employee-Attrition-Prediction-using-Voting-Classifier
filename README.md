@@ -18,8 +18,7 @@ Identifying employees who are likely to resign by combining Random Forest, Gradi
 - **Main risk factors:** overtime, no stock options, low job satisfaction
 - With only 47 leavers in the test set, small differences are not meaningful. Logistic regression performs just as well in cross-validation (0.842 against 0.834)
 
-![Evaluation](images/evaluation.png)
-![Risk drivers](images/risk_drivers.png)
+
 
 ## Workflow
 
